@@ -1,0 +1,22 @@
+{
+  "name": "ram-watcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GNOME Shell extension that warns when available memory is running low",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run build",
+    "install-extension": "npm run build && bash scripts/install.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

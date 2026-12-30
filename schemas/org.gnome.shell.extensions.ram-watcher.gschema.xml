@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="ram-watcher">
+  <schema id="org.gnome.shell.extensions.ram-watcher" path="/org/gnome/shell/extensions/ram-watcher/">
+    <key name="warn-available-gib" type="d">
+      <range min="0.25" max="14.0"/>
+      <default>2.0</default>
+      <summary>Available memory warning threshold (GiB)</summary>
+      <description>
+        Show a warning when MemAvailable is at or below this value.
+        Must be greater than the critical threshold.
+      </description>
+    </key>
+    <key name="critical-available-gib" type="d">
+      <range min="0.1" max="13.5"/>
+      <default>1.0</default>
+      <summary>Available memory critical threshold (GiB)</summary>
+      <description>
+        Show a critical warning when MemAvailable is at or below this value.
+      </description>
+    </key>
+    <key name="warn-psi-percent" type="i">
+      <range min="1" max="100"/>
+      <default>10</default>
+      <summary>Memory pressure warning threshold (percent)</summary>
+      <description>
+        Show a warning when PSI some avg10 for memory stays at or above this
+        percentage for psi-duration-seconds.
+      </description>
+    </key>
+    <key name="critical-psi-percent" type="i">
+      <range min="1" max="100"/>
+      <default>30</default>
+      <summary>Memory pressure critical threshold (percent)</summary>
+      <description>
+        Show a critical warning when PSI some avg10 for memory stays at or
+        above this percentage for psi-duration-seconds.
+      </description>
+    </key>
+    <key name="psi-duration-seconds" type="i">
+      <range min="1" max="60"/>
+      <default>3</default>
+      <summary>Memory pressure hold duration (seconds)</summary>
+      <description>
+        How long the PSI threshold must be exceeded before the warning is shown.
+      </description>
+    </key>
+    <key name="repeat-interval-minutes" type="i">
+      <range min="1" max="60"/>
+      <default>5</default>
+      <summary>Repeat interval (minutes)</summary>
+      <description>
+        Do not show the warning again for this many minutes after it was
+        dismissed, unless the state escalates to critical or memory recovers.
+      </description>
+    </key>
+  </schema>
+</schemalist>

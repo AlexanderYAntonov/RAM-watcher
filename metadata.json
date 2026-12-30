@@ -1,0 +1,9 @@
+{
+  "uuid": "ram-watcher@local",
+  "name": "RAM Watcher",
+  "description": "Monitors available memory and shows a modal warning above all windows when memory is running low.",
+  "shell-version": ["50"],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.ram-watcher",
+  "session-modes": ["user"]
+}

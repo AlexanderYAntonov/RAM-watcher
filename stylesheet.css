@@ -1,0 +1,84 @@
+.modal-dialog.ram-watcher-dialog {
+  width: 34em;
+}
+
+.modal-dialog.ram-watcher-dialog .modal-dialog-content-box {
+  max-width: 34em;
+  spacing: 16px;
+}
+
+.ram-watcher-content {
+  spacing: 14px;
+}
+
+.ram-watcher-header {
+  spacing: 16px;
+}
+
+.ram-watcher-heading {
+  spacing: 6px;
+}
+
+.ram-watcher-title {
+  font-size: 1.36em;
+  font-weight: 800;
+}
+
+.ram-watcher-subtitle {
+  font-size: 1em;
+}
+
+.ram-watcher-badge {
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.8em;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.ram-watcher-badge-warning {
+  background-color: #c64600;
+}
+
+.ram-watcher-badge-critical {
+  background-color: #c01c28;
+}
+
+.ram-watcher-metrics {
+  background-color: rgba(128, 128, 128, 0.14);
+  border-radius: 12px;
+  padding: 12px 14px;
+  spacing: 8px;
+}
+
+.ram-watcher-metric-row {
+  spacing: 16px;
+}
+
+.ram-watcher-metric-value {
+  font-weight: 700;
+}
+
+.ram-watcher-section-title {
+  font-weight: 700;
+}
+
+.ram-watcher-processes {
+  spacing: 6px;
+}
+
+.ram-watcher-process-row {
+  spacing: 16px;
+}
+
+.ram-watcher-process-name {
+  font-weight: 500;
+}
+
+.ram-watcher-process-value {
+  font-weight: 600;
+}
+
+.ram-watcher-footer {
+  font-size: 0.9em;
+}
